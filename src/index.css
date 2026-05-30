@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #FDF2F8; /* Soft Rose White */
+  --color-glass: rgba(255, 255, 255, 0.4);
+  --color-glass-border: rgba(255, 255, 255, 0.5);
+  --color-pink-primary: #ec4899;
+  --color-purple-primary: #8b5cf6;
+  --color-indigo-primary: #6366f1;
+  --color-text-main: #4c1d95; /* Deep Purple */
+  --color-text-muted: #9d174d; /* Deep Rose */
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Quicksand", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-base text-text-main font-body antialiased;
+    background: linear-gradient(-45deg, #fef2f2, #fdf4ff, #eef2ff, #fdf2f8);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-2xl bg-white/40 border border-white/50 rounded-[2.2rem] p-6 transition-all duration-500 shadow-[0_8px_32px_rgba(236,72,153,0.1)];
+  }
+  
+  .glass-btn {
+    @apply bg-pink-primary/80 hover:bg-pink-primary text-white px-6 py-3 rounded-2xl font-bold transition-all active:scale-90 shadow-lg shadow-pink-500/20 cursor-pointer flex items-center justify-center gap-2;
+  }
+
+  .nav-glass {
+    @apply backdrop-blur-3xl bg-white/30 border-r border-white/40 shadow-xl;
+  }
+}
+
+/* Moving Mesh Background */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Floating Animation */
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulse Glow */
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.4); }
+  70% { box-shadow: 0 0 0 15px rgba(236, 72, 153, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0); }
+}
+
+.pulse-pink {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
