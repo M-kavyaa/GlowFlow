@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://kavyamittal.github.io/glowflow",
+  "homepage": "https://M-kavyaa.github.io/glowflow",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

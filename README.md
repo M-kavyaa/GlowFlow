@@ -1,16 +1,22 @@
-# React + Vite
+# GlowFlow ✨🪐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to your **Glow Era**. GlowFlow is a dreamy, high-end productivity dashboard designed for those who want to manifest their goals in style. 
 
-Currently, two official plugins are available:
+Built with glassmorphism, animated mesh gradients, and a lofi aesthetic to make productivity feel like self-care.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
+- **Dreamy Glassmorphism**: Ultra-blur effects and soft pastels.
+- **Floating Universe**: Animated components that bring your dashboard to life.
+- **Manifesting Logic**: Turn your "Tasks" into "Glows" and "Stars."
+- **Cosmic Insights**: Track your magic stats and glow journey.
+- **Local Storage**: Your goals stay with you, saved in your browser.
 
-## React Compiler
+## 🚀 Built With
+- **React** (Dreamy UI orchestration)
+- **Framer Motion** (Floating animations)
+- **Tailwind CSS v4** (Modern aesthetic styling)
+- **Lucide Icons** (Space & Magic themed)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- - -
+Created with 💖 for **Kavya**. 
+Stay glowing! ✨💅
