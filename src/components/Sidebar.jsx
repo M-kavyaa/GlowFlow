@@ -68,7 +68,7 @@ const Sidebar = ({ activeTab, setActiveTab, onOpenModal }) => {
             <div className="flex items-center gap-4 group">
               <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-white/80 shadow-md transition-transform group-hover:rotate-12">
                 <img 
-                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=Ariel&top=longHair&mouth=smile" 
+                  src="https://api.dicebear.com/9.x/avataaars/svg?seed=Ariel&top=straight02&mouth=smile" 
                   alt="Avatar" 
                   className="bg-purple-100 object-cover" 
                 />
