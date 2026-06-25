@@ -18,5 +18,5 @@ Built with glassmorphism, animated mesh gradients, and a lofi aesthetic to make 
 - **Lucide Icons** (Space & Magic themed)
 
 - - -
-Created with 💖 for **Kavya**. 
+Created with 💖. 
 Stay glowing! ✨💅
